@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=LRC-Kara
+GenericName=Karaoke Overlay Studio
+Comment=Create transparent karaoke overlay videos from LRC lyrics
+Exec=lrc-kara
+Icon=lrc-kara
+Terminal=false
+Categories=AudioVideo;Video;Audio;
+StartupNotify=true

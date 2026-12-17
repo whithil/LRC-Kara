@@ -1,0 +1,9 @@
+/target
+/AppDir
+/*.AppImage
+/*.sha256
+*.webm
+*.mov
+*.png
+!assets/lrc-kara.png
+.DS_Store
